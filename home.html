@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Incredible India - Tourism</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    .hero {
+      background: url('1.jpeg') no-repeat center center/cover;
+      height: 80vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      text-align: center;
+      position: relative;
+    }
+    .hero-overlay {
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(0,0,0,0.5);
+    }
+    .hero-content {
+      position: relative;
+      z-index: 2;
+    }
+    .featured img {
+      border-radius: 10px;
+      transition: transform 0.3s ease;
+      height: 220px;
+      object-fit: cover;
+    }
+    .featured img:hover {
+      transform: scale(1.05);
+    }
+    footer {
+      background: #222;
+      color: #ccc;
+      padding: 30px 0;
+    }
+    footer a {
+      color: #f0a500;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+
+<!-- Navigation -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#">Incredible India</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Destinations</a></li>
+        <li class="nav-item"><a class="nav-link" href="Packages.html">Packages</a></li>
+        <li class="nav-item"><a class="nav-link" href="culture.html">Culture</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero Section -->
+<section class="hero">
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <h1 class="display-4 fw-bold">Discover Incredible India</h1>
+    <p class="lead">Heritage • Spirituality • Adventure • Nature</p>
+    <div class="input-group mt-4 w-75 mx-auto">
+      <input type="text" class="form-control" placeholder="Search destinations in India...">
+      <button class="btn btn-warning">Search</button>
+    </div>
+  </div>
+</section>
+
+<!-- Featured Destinations -->
+<section class="py-5 featured">
+  <div class="container">
+    <h2 class="text-center mb-4">Top Indian Destinations</h2>
+    <div class="row g-4">
+      
+      <!-- Destination 1 -->
+      <div class="col-md-4">
+        <div class="card shadow">
+          <img src="Taj_Mahal.jpg" class="card-img-top" alt="Taj Mahal">
+          <div class="card-body">
+            <h5 class="card-title">Agra - Taj Mahal</h5>
+            <p class="card-text">One of the Seven Wonders of the World, symbol of eternal love.</p>
+            <a href="https://www.tajmahal.gov.in/" class="btn btn-warning">Explore</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Destination 2 -->
+      <div class="col-md-4">
+        <div class="card shadow">
+          <img src="kerla.jpg" class="card-img-top" alt="Kerala">
+          <div class="card-body">
+            <h5 class="card-title">Kerala - God's Own Country</h5>
+            <p class="card-text">Relax in houseboats, backwaters & lush green landscapes.</p>
+            <a href="https://irisholidays.com/keralatourism/gods-own-country/" class="btn btn-warning">Explore</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Destination 3 -->
+      <div class="col-md-4">
+        <div class="card shadow">
+          <img src="lan.jpg" class="card-img-top" alt="Leh Ladakh">
+          <div class="card-body">
+            <h5 class="card-title">Leh-Ladakh</h5>
+            <p class="card-text">Adventure, monasteries, and the stunning Himalayas.</p>
+            <a href="https://www.incredibleindia.gov.in/en/ladakh/leh/leh-ladakh-in-the-in-the-lap-of-the-himalayas" class="btn btn-warning">Explore</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Destination 4 -->
+      <div class="col-md-4">
+        <div class="card shadow">
+          <img src="golden.jpg" class="card-img-top" alt="Golden Temple">
+          <div class="card-body">
+            <h5 class="card-title">Amritsar - Golden Temple</h5>
+            <p class="card-text">Spiritual haven and one of the holiest Sikh shrines.</p>
+            <a href="https://www.goldentempleamritsar.org/" class="btn btn-warning">Explore</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Destination 5 -->
+      <div class="col-md-4">
+        <div class="card shadow">
+          <img src="pink.jpg" class="card-img-top" alt="Jaipur">
+          <div class="card-body">
+            <h5 class="card-title">Jaipur - Pink City</h5>
+            <p class="card-text">Forts, palaces, and vibrant culture in Rajasthan.</p>
+            <a href="https://artsandculture.google.com/story/jaipur-india-%E2%80%93-the-pink-city/WwUBAQAH0L_p2A?hl=en" class="btn btn-warning">Explore</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Destination 6 -->
+      <div class="col-md-4">
+        <div class="card shadow">
+          <img src="ganga.webp" class="card-img-top" alt="Varanasi">
+          <div class="card-body">
+            <h5 class="card-title">Varanasi - Spiritual Capital</h5>
+            <p class="card-text">Sacred ghats, Ganga aarti, and ancient temples.</p>
+            <a href="https://servdharm.com/blogs/post/varanasi-the-spiritual-capital-of-india-and-its-sacred-ghats?srsltid=AfmBOopyLSf5QI7Kg0XeuKCW1zm0rZ716-AqXnjZq_HKEygZ_QIERsNc" class="btn btn-warning">Explore</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Culture Section -->
+<section class="py-5 bg-light">
+  <div class="container">
+    <h2 class="text-center mb-4">Indian Culture & Festivals</h2>
+    <div class="row g-4">
+      <div class="col-md-6">
+        <img src="h.webp" class="img-fluid rounded shadow" alt="Holi Festival">
+      </div>
+      <div class="col-md-6 d-flex flex-column justify-content-center">
+        <h4>Festivals of Colors - Holi</h4>
+        <p>Holi is celebrated with colors, joy, and togetherness across India. Experience the spirit of unity and festivity.</p>
+        <h4>Lights of Diwali</h4>
+        <p>Diwali, the festival of lights, symbolizes the victory of good over evil. Streets and homes sparkle with diyas & fireworks.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Packages Section -->
+<section class="py-5">
+  <div class="container">
+    <h2 class="text-center mb-4">Popular Travel Packages</h2>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="card shadow">
+          <div class="card-body">
+            <h5 class="card-title">Golden Triangle Tour</h5>
+            <p class="card-text">Delhi - Agra - Jaipur (5 Nights / 6 Days)</p>
+            <p><strong>₹25,000</strong> per person</p>
+            <a href="#" class="btn btn-success">Book Now</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card shadow">
+          <div class="card-body">
+            <h5 class="card-title">Kerala Backwaters</h5>
+            <p class="card-text">Cochin - Alleppey - Munnar (6 Nights / 7 Days)</p>
+            <p><strong>₹32,000</strong> per person</p>
+            <a href="#" class="btn btn-success">Book Now</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card shadow">
+          <div class="card-body">
+            <h5 class="card-title">Himalayan Adventure</h5>
+            <p class="card-text">Leh - Nubra - Pangong (7 Nights / 8 Days)</p>
+            <p><strong>₹45,000</strong> per person</p>
+            <a href="#" class="btn btn-success">Book Now</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Testimonials -->
+<section class="py-5 bg-light">
+  <div class="container">
+    <h2 class="text-center mb-4">Traveler Experiences</h2>
+    <div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-inner text-center">
+        <div class="carousel-item active">
+          <blockquote class="blockquote">
+            <p class="mb-4">"Taj Mahal was a dream come true. Incredible hospitality!"</p>
+            <footer class="blockquote-footer">Ananya Singh</footer>
+          </blockquote>
+        </div>
+        <div class="carousel-item">
+          <blockquote class="blockquote">
+            <p class="mb-4">"Kerala's backwaters gave me the most peaceful experience."</p>
+            <footer class="blockquote-footer">Ravi Verma</footer>
+          </blockquote>
+        </div>
+        <div class="carousel-item">
+          <blockquote class="blockquote">
+            <p class="mb-4">"Leh Ladakh road trip is unforgettable, pure adventure!"</p>
+            <footer class="blockquote-footer">Priya Nair</footer>
+          </blockquote>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="text-center">
+  <div class="container">
+    <p>&copy; 2025 Incredible India Tourism. All rights reserved.</p>
+    <p>
+      <a href="#">Facebook</a> | 
+      <a href="#">Instagram</a> | 
+      <a href="#">Twitter</a>
+    </p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
